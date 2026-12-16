@@ -89,6 +89,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [BridgeAthletic](https://www.bridgeathletic.com/) - Builds individual strength programs and tracks completed training in person or remotely.
 - [Enode](https://enode.ai/) - Measures lifting velocity and breaks Olympic lifts into phases for analysis.
 - [Final Surge](https://www.finalsurge.com/) - Combines training plans with workout logs for coaches and endurance athletes.
+- [HYROX Training Plan Generator](https://github.com/oskaradolfsson/awesome-hybrid-training/pull/1) - Builds a 4, 8 or 12 week HYROX training plan by athlete level and training days, with a finish-time estimator.
 - [STATSports Academy](https://statsports.com/academy) - Uses a wearable GPS tracker to measure sprint distance, maximum speed and work rate.
 - [TeamBuildr](https://www.teambuildr.com/) - Helps strength coaches build team workouts and monitor athletes in the weight room.
 - [TrainingPeaks](https://www.trainingpeaks.com/become-a-coach/) - Schedules endurance and strength sessions and lets coaches comment on completed workouts.

@@ -5,6 +5,8 @@
 
 Find a tool for your next practice, film session or match day. Choose by coaching task, then check the sport, supported devices and equipment each tool needs.
 
+⭐ **Found this list useful?** Star the repository to support its continued maintenance and easily find it again.
+
 > **Sponsor this directory** · [Ask about the top placement](https://github.com/stackindex/awesome-sports-coaching-tools/issues/new?template=sponsorship.yml) (public inquiry). Paid placements carry an **Ad** label. [Sponsorship policy](CONTRIBUTING.md#sponsorship)
 
 ## Find a tool

@@ -56,6 +56,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Sport Session Planner](https://www.sportsessionplanner.com/) - Creates and shares animated three-dimensional soccer sessions for players and academy staff.
 - [Sportplan](https://www.sportplan.net/) - Builds shareable sessions from drills and animations for sports including rugby, cricket and netball.
 - [The Coaching Manual](https://www.thecoachingmanual.com/) - Organizes soccer drills by age and topic and provides season plans for youth teams.
+- [US Soccer Coaching License Pathway](https://soccer-coaching-license-two.vercel.app/) - Free independent guide to the U.S. Soccer coaching license pathway: three-question next-step check, requirements, time and published fees from Grassroots to Pro.
 
 ## Game Video & Analysis
 

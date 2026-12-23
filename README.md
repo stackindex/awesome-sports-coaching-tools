@@ -88,6 +88,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 
 ## Strength & Conditioning
 
+- [Boxing Round Timer](https://z-ax.com/boxingtimer/boxing-round-timer/) - Runs boxing, MMA, Tabata and HIIT rounds in the browser with set rounds, work, rest and warm-up times and a bell at each change.
 - [BridgeAthletic](https://www.bridgeathletic.com/) - Builds individual strength programs and tracks completed training in person or remotely.
 - [Enode](https://enode.ai/) - Measures lifting velocity and breaks Olympic lifts into phases for analysis.
 - [Final Surge](https://www.finalsurge.com/) - Combines training plans with workout logs for coaches and endurance athletes.
